@@ -8,7 +8,7 @@ E.g. A character tell to your character:
 // normal color:
 "Bye. *he start to wave his arms and flies away like a bird*"
 ```
-If his character is not some kind of bird (and he probably is not) you probably should not believe that flies away.
+If his character is not some kind of bird (and he probably is not) you probably should not believe that he flew away.
 But if you see this:
 ```
 // normal color
