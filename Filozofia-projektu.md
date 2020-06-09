@@ -23,7 +23,7 @@ W trakcie projektowania i programowanie tej gry chcę kierować się poniższymi
 2. Gracze logujący się częściej niż raz na 12 godzin nie powinny móc osiągnąć więcej w mechanice gry niż logujący się równo co 12 godzin
 
 ### Dodatkowe Zasady (SR - Secondary Rules)
-1. Żadne akcje postaci wpływające na mechanikę lub służące do komunikacji nie powinny wykonywać się natychmiastowo
+1. Żadne akcje postaci wpływające na mechanikę lub służące do komunikacji na odległość nie powinny wykonywać się natychmiastowo
 2. Wszystkie obiekty stworzone przez postacie powinny niszczeć z czasem
 3. Nie powinno być rzeczy do których postacie mają nieskończony dostęp
 4. Dostęp do świata, technologi i zasobów powinien być przyznawany postaciom stopniowo, w raz z rozwojem gry
