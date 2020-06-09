@@ -6,7 +6,7 @@
  - specjalnie wyznaczone osoby mają posiadać rolę mistrzów gry (GM - game master), znaną z tradycyjnych sesji rpg
  - śmierć postaci w grze jest permanentna
  - mistrzowie gry nie mogą zabić postaci która nie udzieli na to zgody (lub zgody na podjęcie ryzyka śmierci)
- - inne postacie powinny być zniechęcane do wzajemnego zabijania się (np. przez długi czas potrzebny na dobicie ciężko rannej postaci), ale nie powinno to być uniemożliwiane
+ - inne postacie powinny być zniechęcane do wzajemnego zabijania się (np. przez długi czas potrzebny na dobicie ciężko rannej postaci), ale nie powinno to być uniemożliwiane (punkt do przemyślenia)
 
 ## Język
 Docelowo chcę by gra była wielojęzykowa. Jednak wstępnie piszę polską wersję, dla polskich graczy.
