@@ -1,19 +1,19 @@
 # CHARACTER CREATION
 
-To craete new character player need cross between character wizard steps.
-- select race
-- select gender
-- select name
+Tworzenie nowej postaci:
+- wybór rasy
+- wybór płci
+- wybór imienia
 
-## Select race
-Player need to choose from one of playable races. Fow now it's:
+## Rasa
+Wybór jednej z dostępnych w grze rasa. W tym momencie to:
 
-### Human
-Avarage race that have short life span, but fast learning speed.
-Have a big dispersion between race individuals - means that their initial state can be very various.
+### Człowiek
+Rasa z krótką długością życia (1.5 roku IRL), szybko ucząca się.
+Jednostki tej rasy mogą bardzo różnić się od siebie.
 
-## Select gender
-They are some differences in statistics, various between different races. e.g. human women usually have less strength, but more agility.
+## Płeć
+Wybór płci może wpłynąć na podstawowe statystyki postaci, różnie zależnie od rasy.
 
-## Select name
-Character name, not available for other character - if you don't tell them about it. It is visible for you and game masters, should be you character true name.
+## Imię
+Imię postaci, nie widoczne dla innych graczy - chyba, że twoja postać zdradzi je w rozmowie. Widoczne dla ciebie i dla GM, powinno reprezentować "prawdziwe" imię tej osoby.
