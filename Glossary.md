@@ -20,3 +20,9 @@ You character really saw this. The other character could use magic item, technol
 
 ## Great Lighthouse
 Great Lighthouse is an artifact, created by gods in the center of Alcarin world. It is placed on big, rock formation with almost flat walls, around 5 km heights, and 1 km width. It is the main source of light in the Alcarin world. It is the source of warm too - territories close to it are most hot ones, the farthest are permafrost. 
+
+## IRL
+In real life - odniesienie do naszego świata, w przeciwieństwie do świata gry.
+
+## Game Master (GM)
+Mistrz gry, osoba mająca pół boski wpływ na świat gry, mogąca wcielać się dynamicznie w jakieś postacie, manipulować zjawiskami naturalnymi etc.
