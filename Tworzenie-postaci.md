@@ -1,4 +1,4 @@
-# CHARACTER CREATION
+# Tworzenie postaci
 
 Tworzenie nowej postaci:
 - wybór rasy
