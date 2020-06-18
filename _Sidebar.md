@@ -1,1 +1,1 @@
-[Strona Główna](/home)
+[Strona Główna](./home)
