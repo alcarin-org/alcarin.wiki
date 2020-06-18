@@ -8,3 +8,4 @@ Jak to działa:
  - [fabuła](./Opowieść)
  - [słowniczek pojęć](./Glossary)
  - [cykl dobowy](./Cykl-dobowy)
+ - [tworzenie postaci](./Tworzenie postaci)
