@@ -6,4 +6,5 @@ Planowany świat gry to post-apo fantasy - miejsce w którym ledwo zrodzone rasy
 Sprawdź [filozofię projektu](./Filozofia-projektu) aby dowiedzieć się więcej.
 Jak to działa:
  - [fabuła](./Opowieść)
+ - [słowniczek pojęć](./Gloassary)
  - [cykl dobowy](./Cykl-dobowy)
